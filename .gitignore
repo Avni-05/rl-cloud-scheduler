@@ -1,0 +1,18 @@
+# Python venv
+backend/venv/
+
+# Node modules
+frontend/node_modules/
+
+# Python cache
+**/__pycache__/
+
+# Model files
+backend/saved_models/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
